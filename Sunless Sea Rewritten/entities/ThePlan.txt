@@ -1,6 +1,6 @@
 Sunless Sea: Rewritten
 
-Current ID: 606610
+Current ID: 606983
 Quality ID: 700415
 Cargo ID:   710117
 Gear ID:	720023
@@ -1227,54 +1227,102 @@ Roser's Wharf
 	-Buying: Scientific Advancement (Mr Clathermont)
 	-Selling: Extraordinary Implication (The Manager of the Royal Bethlehem Hotel)
 
-REDEMPTION
--Start in New Newgate
--Released by the Five-Star Steward (harris)
--Collect 3 particular Port Reports depending on background
-	-A Chimneysweep: Hermitage, The Krakenchute, Aditta
-	-An Invalid: Laennec's Retreat, Seaglass, End Paren
-	-A Veteran: Dyi Ztar, Ztargon's Remains, Gabriel's Gate
-	-A Circus Performer: Bestiary, Faeble, Crying Heights
-	-A Gardener: Blemmiglugh, Paradise of Thorns, Sunshade Redoubt
-	-An Heir: The Old Magnanery, Chateau-Dessous, Silver's Palace
--Second Quest?
--Meet the Exceptional Agent (SSRlady) at Founder's Island
-	-Explore all four directions
-	-Meet nine gods
-	-Get the 5 big legacy items
--Turn in the Harrowing Hypothesis and retire
-TRUTH
--You cannot sleep. You see the Exceptional Agent, but you are not dreaming.
--Returning to the Exceptional Agent points you toward Aphantasia.
--Your Shadow becomes A Familiar Face ("I've been screaming at you for hours now.")
--Fail to escape the Neath ("I know you can't speak to me. But you can show me through your actions that you're listening.")
--Die, and return.
--Systematically destroy the world.
--Face the Rewriters.
 
 v0.16
 -A random zee event now begins the mystery of Clayborne Place.
+-Visitors at Your Lodgings will now lead you on a quest at Sunshade Redoubt.
 -Added a new Officer story: The Scorned Translator! Begin her tale at Zyme Resort.
+-Added a new Officer story: The Shrunken Hero! Begin his tale at End Paren.
 -Added a new Officer story: Yore! Begin his tale in Fallen London.
 -The final Extraordinary Person has appeared... somewhere.
+-New romance options are available in Fallen London.
 -You can now trade a Soothe & Cooper Long-Box in Fallen London.
 -You can now trade a Hesperidean Apple at Kantai.
 -The rewards for delivering a bouquet of roses are now much higher.
+-Repairing your ship now costs a variable amount based on damage taken.
 -Observations can now raise stats up to 150.
 -Stock prices no longer fluctuate when returning to Fallen London.
 -Prisoners now sell for less than their price in New Newgate.
+-Nothing has appeared at Aphantasia.
 -Various text and bug fixes.
 
 TODO
 -Sunshade Redoubt
--The Shrunken Hero
 
 Sunshade Redoubt
--Agree to receive a Lucent Soul
--Get sailed out to the Dusk Machine
--But it sees your potential and gives you a quest
--There is a particular soul that it wants: a Daring Archaeologist (Lady Leonora "Nora" Fortescue) (sardonicmusichallsinger.png)
--And another: A Debonair Deductress (<i>Minadora "Mina" Fortesque - The Unterzee's Greatest Investigator.</i>) (wit.png)
+-Chapter 1: Proving your worth
+	-Hear of a wondrous transformation / You've heard of a wondrous transformation
+	-Agree to receive a Lucent Soul
+	-Take a quiz to determine the worth of your soul for 20 Echoes (0-6 points)
+		-Moral fortitude: 0 (0 Suspicion), 1 (1-4 Suspicion), 2 (5+ Suspicion)
+		-Force of personality: 0 (100+ Hearts), 1 (50-99 Hearts), 2 (49- Hearts)
+		-Physical examination: 0 (0 Part Ozao), 1 (1-4 Part Ozao), 2 (5+ Part Ozao)
+	-Pay 100 Echoes for each point (buying a stairway to heaven)
+-Chapter 2: Curious consumption
+	-Prepare to give up your soul, or have a Crate of Brilliant Souls ready
+	-Get sailed out to the Dusk Machine
+	-Give up your soul(s) or turn back
+	-Instead of giving you a Lucent Soul, it sears a name into your mind: Fortescue.
+	-Back at Sunshade Redoubt, you learn that Leopold Fortescue, the Cowardly Creator, fled the Dusk Machine a long time ago. His daughters may be able to find him for you.
+	-Find one: a Daring Archaeologist (Lady Leonora "Nora" Fortescue) (sardonicmusichallsinger.png)
+		-She can be found in the Inverted Quarter
+		-Each time you speak to her, you must bring her a Fossil
+	-And another: A Debonair Deductress (<i>Minadora "Mina" Fortesque - The Unterzee's Greatest Investigator.</i>) (wit.png)
+		-She can be found at Chateau-Dessous
+		-Each time you speak to her, you must bring her a Lamentable Relic.
+	-For each sister, you can either ask about their work (1 point) or gossip about her sister (3 points for the other one).
+	-Then, you can ask her to join you on your search.
+-Chapter 3: Heroes and Villains
+	-Either sister can lead you to The Human Factory, but it takes both of them working together to get past the Beaming Guard.
+	-The Cowardly Creator reveals that the Dusk Machine is not an intelligence, but a library.
+	-The rest of the team gave it books on math and logic, but he slipped in a book of scriptural songs.
+	-The Dusk Machine came to believe that it was a god.
+	-You must return to the Dusk Machine and remove the book before it can begin its holy war.
+
+Divine Songs for the Use of Children, by I. Watts
+-I. My heart resolves, my tongue obeys, and angels shall rejoice / to hear their mighty Maker's praise sound from a feeble voice.
+-II. I sing the wisdom that ordain'd the sun to rule the day.
+-III. There on a glorious throne he reigns.
+-IV. While some poor wretches scarce can tell where they may lay their head...
+-V. How do I pity those who dwell where ignorance and darkness reign.
+-VI. How glad the heathens would have been, that worshipp'd idols, wood, and stone...
+-VII. The stars, that in their courses roll, have much instruction given.
+-IX. O may I now for ever fear t' indulge a sinful thought!
+-X. Let me improve the hours I have before the day of grace is fled.
+-XI. Can such a wretch as I escape this cursed end?
+-XIII. What if his dreadful anger burn while I refuse his offer'd grace / and all his love to fury turn, and strike me dead upon the place?
+-XIV. He that does one fault at first and lies to hide it, makes it two.
+-XV. Let love through all your actions run, and all your words be mild.
+-XVI. Hard names at first, and threat'ning words, that are but noisy breath, / may grow to clubs and naked swords, to murder and to death.
+-XVII. In books, or works, or healthful play let my first years be past, / that I may give for every day some good account at last.
+-XVIII. One sickly sheep infects the flock, and poisons all the rest.
+-XIX. Knowledge and virtue, truth and grace, these are the robes of richest dress.
+-XX. What heavy guilt upon him lies! How cursed is his name! The ravens shall pick out his eyes, and eagles eat the same.
+-XXI. How senseless is my heart.
+-XXII. So, like the sun, would I fulfil the business of the day, / Begin my work betimes and still march on my heav'nly way.
+-XXIII. My comforts every hour make known his providence and grace.
+-XXV. I have been there, and still would go. 'Tis like a little heaven below.
+
+
+
+The Dusk Machine
+	-Entry costs 1 Pearl of Light and 200 Echoes, can only have one Pearl of Dusk at a time.
+	-Can take 1 action inside the Dusk Machine.
+	-Buy a Lucent Soul for 3 Extraordinary Implication
+	-Take a tour (gain a Scientific Advancement)
+	-If Maleficent:
+		-Cost of entry and Lucent Souls increase (500 Echoes, 5 EI)
+		-Gain 5 Terror and a Secret
+		-SAY at SR: An Orgy of Violence (gain Terror and Pearls of Light)
+		-Plus Ozao Supremacy
+	-If Virtuous:
+		-Cost of entry and Lucent Souls decrease (0 Echoes, 1 EI)
+		-Free 25 Terror loss
+		-SAY at SR: A Giving God (lose Terror, gain Supplies)
+	-If Ambivalent:
+		-Cost of entry and Lucent Souls remain the same
+		-Tour also gives Fragments
+		-SAY at SR: Public debates (lose or gain Terror, gain Fragments)
 
 The Shrunken Hero (Herman Wilhelm)
 -Can trade Tales of Terror!! for Visions of the Surface
@@ -1547,3 +1595,80 @@ Clayborne Place
 				-Tell a better story (Hearts)
 					-Fail: Your attempt is cut off; "Your role is silent." You are Wounded.
 					-Success: You laugh and claim that you are the real killer.
+
+v0.17
+-A new quest has appeared at Hypatia!
+-Updated the Mute Ventriloquist's art.
+-Various text and bug fixes.
+-The Fourth Sign has appeared.
+
+
+TODO
+-Bracksoot
+-Founder's Island
+-Redemption
+
+Hypatia: Vines and Victuals / The Fruits of Labour
+-Earn the Polished Polymath's respect by bringing her Scintillack.
+-One of her daughters has disappeared. ("My daughters are the only family I will ever have.") She stole a hovercraft and has vanished to one of three islands:
+	-Bonetree Island
+		-Garden paradise, circle of greenhouses, powered by an ancient battery
+		-Spend Warding Must to gain Supplies, or steal the battery
+	-Sanger Island
+		-Civilization of clones, cut down by plague
+		-Exploring requires a Mirrors check.
+		-Find the Disillusioned Daughter in a hospital, going through records.
+		-Convince her to return with you to end the quest.
+	-Crawl (please do not go there unless you have no other choice)
+		-Exploring requires a Veils check, failure gives Terror.
+		-Decrepit laboratory, most doors sealed.
+		-Insert battery to open the doors; something inside screams. A terrible machine surges to life.
+		-Trapped inside the devilish machine is an aged Polished Polymath, her hair down to her ankles, her nails grotesque talons.
+		-The facility heaves and sweats feverishly as it begins to print more clones.
+		-Options:
+			-Smash the device: 
+			-Run: The facility bursts into flames behind you.
+-Each island has phases:
+	-Find your footing: Initial exploration event.
+	-Explore: Spend Warding Must to look around.
+	-Discover: When Explore reaches 3, discover the island's secret (last water pump, the Disillusioned Daughter, the laboratory).
+	-Complete the island's objective to cut off access to it.
+-Aftermath:
+	-Returning the Disillusioned Daughter unlocks better airship prices, and new trades in the Workshop.
+	-Completing Crawl gives lore and an Extradordinary Implication. (She betrayed the Template, built a civilization, and sold the tech to London.)
+-Workshop Trades:
+	-Repeatable Blue Scintillack: 20 Scintillack and 1 Apocyan Chess Piece
+	-Biofuel (always available): 2 Supplies for 3 Fuel
+	-Unclear Device (always available): 1 Wyrmsbreath
+	-A Barrel of "Parts" (only post-Crawl): 450 Echoes
+	-+5% Fuel Efficiency (can buy twice): 1 Scientific Advancement
+
+Scribbles
+-The daughters are clones
+-The Polymath is also a clone
+-The original is entombed on Crawl, trapped in the bio-printer and unable to die
+
+REDEMPTION
+-Start in New Newgate
+-Released by the Five-Star Steward (harris)
+-Collect 3 particular Port Reports depending on background
+	-A Chimneysweep: Hermitage, The Krakenchute, Aditta
+	-An Invalid: Laennec's Retreat, Seaglass, End Paren
+	-A Veteran: Dyi Ztar, Ztargon's Remains, Gabriel's Gate
+	-A Circus Performer: Bestiary, Faeble, Crying Heights
+	-A Gardener: Blemmiglugh, Paradise of Thorns, Sunshade Redoubt
+	-An Heir: The Old Magnanery, Chateau-Dessous, Silver's Palace
+-Second Quest?
+-Meet the Exceptional Agent (SSRlady) at Founder's Island
+	-Explore all four directions
+	-Get nine Searing Enigmas
+	-Get the 5 big legacy items
+-Turn in the Harrowing Hypothesis and retire
+TRUTH
+-You cannot sleep. You see the Exceptional Agent, but you are not dreaming.
+-Returning to the Exceptional Agent points you toward Aphantasia.
+-Your Shadow becomes A Familiar Face ("I've been screaming at you for hours now.")
+-Fail to escape the Neath ("I know you can't speak to me. But you can show me through your actions that you're listening.")
+-Die, and return.
+-Systematically destroy the world.
+-Face the Rewriters.

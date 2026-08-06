@@ -45,6 +45,13 @@
 				"MusicTrackName": "AlienMinimee"
 			},
 			{
+				"Name": "ImprisonedForLife",
+				"AreaId": 606966,
+				"Area": null,
+				"PrefabName": "Godfall",
+				"MusicTrackName": "AlienMinimee"
+			},
+			{
 				"Name": "Wyrmsmouth",
 				"AreaId": 605585,
 				"Area": null,
@@ -126,7 +133,7 @@
 				"AreaId": 105140,
 				"Area": null,
 				"PrefabName": "Stargate",
-				"MusicTrackName": "VictoryMusic"
+				"MusicTrackName": "DeathMusic"
 			},
 			{
 				"Name": "Zeppelin",
@@ -196,6 +203,12 @@
 				"QualityId": 710087,
 				"Quality": null,
 				"Tooltip": "It won't make a difference."
+			},
+			{
+				"Name": "Eject the Radiant Runaway",
+				"QualityId": 710159,
+				"Quality": null,
+				"Tooltip": "Try it. We'll see how many I can take with me."
 			}
 		],
 		"LegacyUnlockQualities": [
