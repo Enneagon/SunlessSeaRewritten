@@ -66,6 +66,13 @@
 				"MusicTrackName": "UnadornedTerror"
 			},
 			{
+				"Name": "Truth",
+				"AreaId": 607133,
+				"Area": null,
+				"PrefabName": "Vienna",
+				"MusicTrackName": "UnadornedTerror"
+			},
+			{
 				"Name": "Umwelt Isles",
 				"AreaId": 605296,
 				"Area": null,
@@ -551,6 +558,16 @@
 			{
 				"Name": "Posey",
 				"QualityId": 720026,
+				"Quality": null
+			},
+			{
+				"Name": "Lilac",
+				"QualityId": 110545,
+				"Quality": null
+			},
+			{
+				"Name": "Reborn",
+				"QualityId": 700430,
 				"Quality": null
 			}
 		]

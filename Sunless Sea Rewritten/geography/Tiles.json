@@ -9835,19 +9835,6 @@
 					},
 					{
 						"ParentTile": null,
-						"Label": "Anthe",
-						"Description": "",
-						"Position": {
-							"X": 980,
-							"Y": 170
-						},
-						"Subsurface": true,
-						"DiscoveryValue": 50,
-						"Radius": 100,
-						"Important": false
-					},
-					{
-						"ParentTile": null,
 						"Label": "Ashport",
 						"Description": "",
 						"Position": {
@@ -11469,19 +11456,6 @@
 					},
 					{
 						"ParentTile": null,
-						"Label": "Aigul",
-						"Description": "",
-						"Position": {
-							"X": 1010,
-							"Y": 127
-						},
-						"Subsurface": true,
-						"DiscoveryValue": 50,
-						"Radius": 120,
-						"Important": false
-					},
-					{
-						"ParentTile": null,
 						"Label": "Davey Port",
 						"Description": "",
 						"Position": {
@@ -12016,19 +11990,6 @@
 						"Subsurface": false,
 						"DiscoveryValue": 50,
 						"Radius": 100,
-						"Important": false
-					},
-					{
-						"ParentTile": null,
-						"Label": "Nook",
-						"Description": "",
-						"Position": {
-							"X": 238,
-							"Y": 40
-						},
-						"Subsurface": true,
-						"DiscoveryValue": 50,
-						"Radius": 80,
 						"Important": false
 					}
 				],
@@ -14451,19 +14412,6 @@
 					},
 					{
 						"ParentTile": null,
-						"Label": "Scrimshander",
-						"Description": "",
-						"Position": {
-							"X": 1009,
-							"Y": 1074
-						},
-						"Subsurface": true,
-						"DiscoveryValue": 50,
-						"Radius": 150,
-						"Important": false
-					},
-					{
-						"ParentTile": null,
 						"Label": "Glass Harbour",
 						"Description": "",
 						"Position": {
@@ -15622,19 +15570,6 @@
 						"DiscoveryValue": 50,
 						"Radius": 50,
 						"Important": true
-					},
-					{
-						"ParentTile": null,
-						"Label": "Dahut",
-						"Description": "",
-						"Position": {
-							"X": 631,
-							"Y": 706
-						},
-						"Subsurface": true,
-						"DiscoveryValue": 50,
-						"Radius": 150,
-						"Important": false
 					},
 					{
 						"ParentTile": null,
@@ -18848,19 +18783,6 @@
 						"DiscoveryValue": 50,
 						"Radius": 100,
 						"Important": false
-					},
-					{
-						"ParentTile": null,
-						"Label": "Rosegate",
-						"Description": "",
-						"Position": {
-							"X": 860,
-							"Y": 913
-						},
-						"Subsurface": true,
-						"DiscoveryValue": 50,
-						"Radius": 80,
-						"Important": false
 					}
 				],
 				"PhenomenaData": [],
@@ -19366,19 +19288,6 @@
 						"Subsurface": false,
 						"DiscoveryValue": 50,
 						"Radius": 50,
-						"Important": false
-					},
-					{
-						"ParentTile": null,
-						"Label": "Wrack",
-						"Description": "",
-						"Position": {
-							"X": 961,
-							"Y": 24
-						},
-						"Subsurface": true,
-						"DiscoveryValue": 50,
-						"Radius": 80,
 						"Important": false
 					}
 				],
@@ -19925,19 +19834,6 @@
 				"LabelData": [
 					{
 						"ParentTile": null,
-						"Label": "The Undercrow",
-						"Description": "",
-						"Position": {
-							"X": 770,
-							"Y": 480
-						},
-						"Subsurface": true,
-						"DiscoveryValue": 50,
-						"Radius": 150,
-						"Important": false
-					},
-					{
-						"ParentTile": null,
 						"Label": "Ol' Glittering Light",
 						"Description": "",
 						"Position": {
@@ -20454,19 +20350,6 @@
 						"Subsurface": false,
 						"DiscoveryValue": 50,
 						"Radius": 50,
-						"Important": false
-					},
-					{
-						"ParentTile": null,
-						"Label": "Hideaway",
-						"Description": "",
-						"Position": {
-							"X": 1206,
-							"Y": 1003
-						},
-						"Subsurface": true,
-						"DiscoveryValue": 50,
-						"Radius": 80,
 						"Important": false
 					}
 				],

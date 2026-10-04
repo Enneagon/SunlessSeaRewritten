@@ -1,6 +1,6 @@
 Sunless Sea: Rewritten
 
-Current ID: 606983
+Current ID: 607200
 Quality ID: 700415
 Cargo ID:   710117
 Gear ID:	720023
@@ -1596,9 +1596,13 @@ Clayborne Place
 					-Fail: Your attempt is cut off; "Your role is silent." You are Wounded.
 					-Success: You laugh and claim that you are the real killer.
 
-v0.17
+v1.0
+-Completed an Ambition: Redemption! Rejoice, for the truth shall set you free.
 -A new quest has appeared at Hypatia!
 -Updated the Mute Ventriloquist's art.
+-Added some Overheard at Zee events.
+-Added 50 new Something Awaits You barks.
+-Removed Ye Olde Debugger's Shoppe.
 -Various text and bug fixes.
 -The Fourth Sign has appeared.
 
@@ -1606,7 +1610,6 @@ v0.17
 TODO
 -Bracksoot
 -Founder's Island
--Redemption
 
 Hypatia: Vines and Victuals / The Fruits of Labour
 -Earn the Polished Polymath's respect by bringing her Scintillack.
@@ -1671,4 +1674,42 @@ TRUTH
 -Fail to escape the Neath ("I know you can't speak to me. But you can show me through your actions that you're listening.")
 -Die, and return.
 -Systematically destroy the world.
+	-Aditta (Shade)
+	-Silver's Palace (Silver)
+	-Aphantasia (The Source)
+	-Culicida (The Swarm)
+	-Kirai Komainu (Nunilo/Alodia)
+	-Hermitage (Who Weeps)
+	-Henson's Landing (Pando)
+	-Faeble (Titania)
+	-Arms of the Machine (The Machine)
+	-Ztargon's Remains (Ztargon)
+	-The Krakenchute (Rorschach)
+	-Trojan's Rook (Mr Feathers)
+	-The Dusk Machine (The Dusk Machine)
+	-Bracksoot (The Majority)
+	-Wyrmsmouth (Sleet)
+Get 8 messages:
+	-That was reckless. You can never go back to that port.
+	-You have gone too far. Cease. Think about what you're doing. There is still time to turn back.
+	-Incomprehensible damage. To erase a god exceeds all of history's book-burnings, all together.
+	-Stop. You foolish, impudent child. Do you not realize all that we have done for you?
+	-Please. Listen to me. Stop. No more.
+	-You're not thinking. Wait until you have your senses. End this madness.
+	-WHAT DO YOU WANT? WHAT DO YOU WANT? WHAT DO YOU WANT?
+	-Fine. There is only one path for you now. I am what you wanted. Come to me. Find me in the World of Light.
 -Face the Rewriters.
+
+Posey overheard:
+Incomparable Actress, Intrusive Ozao, Rambunctious Ronin, Sunny Surfacer, Noxious Butcher, Tilted Tinkerer
+
+Woolsthorpe & Pendergast Patent Office
+-The Clawing
+-Nergal's Roar
+-Negatively Charged Photon Cannon
+-Solidified Neutrino Blaster
+-Organic Secondary Engine
+-Turgid Organ
+-Venator's Longing
+-World Breaker
+-Zong of the Zee

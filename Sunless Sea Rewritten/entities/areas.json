@@ -289,6 +289,22 @@
 	},
 	{
 		"World": null,
+		"Name": "Irem",
+		"Description": "None have ever spoken truthfully of this place.",
+		"ImageName": "irem_port",
+		"MarketAccessPermitted": false,
+		"MoveMessage": "Falling asleep...",
+		"HideName": false,
+		"RandomPostcard": false,
+		"MapX": 0,
+		"MapY": 0,
+		"UnlocksWithQuality": null,
+		"ShowOps": false,
+		"PremiumSubRequired": false,
+		"Id": 607021
+	},
+	{
+		"World": null,
 		"Name": "Namerigawa",
 		"Description": "The court, religious, and residential district of the Shogunate.",
 		"ImageName": "khansglory_port",
@@ -306,7 +322,7 @@
 	{
 		"World": null,
 		"Name": "Neokamakura",
-		"Description": "The military and indistrial district of the Shogunate.",
+		"Description": "The military and industrial district of the Shogunate.",
 		"ImageName": "khansheart_port",
 		"MarketAccessPermitted": false,
 		"MoveMessage": "You have entered harbour.",
@@ -1009,7 +1025,7 @@
 	},
 	{
 		"World": null,
-		"Name": "The Wisp-Ways",
+		"Name": "World of Light",
 		"Description": null,
 		"ImageName": null,
 		"MarketAccessPermitted": false,
@@ -1022,6 +1038,22 @@
 		"ShowOps": false,
 		"PremiumSubRequired": false,
 		"Id": 104545
+	},
+	{
+		"World": null,
+		"Name": "Truth",
+		"Description": null,
+		"ImageName": null,
+		"MarketAccessPermitted": false,
+		"MoveMessage": "An ending approaches...",
+		"HideName": false,
+		"RandomPostcard": false,
+		"MapX": 0,
+		"MapY": 0,
+		"UnlocksWithQuality": null,
+		"ShowOps": false,
+		"PremiumSubRequired": false,
+		"Id": 607133
 	},
 	{
 		"World": null,
