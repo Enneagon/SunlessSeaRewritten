@@ -272,6 +272,22 @@
 		"Id": 101985
 	},
 	{
+        "World": null,
+        "Name": "Naples",
+        "Description": "Oh?",
+        "ImageName": "aestival_port",
+        "MarketAccessPermitted": false,
+        "MoveMessage": "Falling asleep...",
+        "HideName": false,
+        "RandomPostcard": false,
+        "MapX": 0,
+        "MapY": 0,
+        "UnlocksWithQuality": null,
+        "ShowOps": false,
+        "PremiumSubRequired": false,
+        "Id": 607234
+    },
+	{
 		"World": null,
 		"Name": "Aphantasia",
 		"Description": "The city that isn't there.",

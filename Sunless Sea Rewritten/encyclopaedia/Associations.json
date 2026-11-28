@@ -17,6 +17,13 @@
 				"MusicTrackName": "BustlingLondon"
 			},
 			{
+				"Name": "Vienna",
+				"AreaId": 607234,
+				"Area": null,
+				"PrefabName": "Surface",
+				"MusicTrackName": "BustlingLondon"
+			},
+			{
 				"Name": "Victory Legacy",
 				"AreaId": 0,
 				"Area": null,

@@ -1,6 +1,6 @@
 Sunless Sea: Rewritten
 
-Current ID: 607200
+Current ID: 607272
 Quality ID: 700415
 Cargo ID:   710117
 Gear ID:	720023
@@ -1599,9 +1599,12 @@ Clayborne Place
 v1.0
 -Completed an Ambition: Redemption! Rejoice, for the truth shall set you free.
 -A new quest has appeared at Hypatia!
+-A new repeatable event can be unlocked at Founder's Island.
+-A new area has appeared in Fallen London.
 -Updated the Mute Ventriloquist's art.
 -Added some Overheard at Zee events.
 -Added 50 new Something Awaits You barks.
+-Signals of Virtue has been moved to End Paren.
 -Removed Ye Olde Debugger's Shoppe.
 -Various text and bug fixes.
 -The Fourth Sign has appeared.
@@ -1713,3 +1716,24 @@ Woolsthorpe & Pendergast Patent Office
 -Venator's Longing
 -World Breaker
 -Zong of the Zee
+
+Founder's Island
+-No SAY: Lure out the Aloof Nurse with Prisoner's Honey (grants SAY 1-100)
+-1-25: Enter the dream of...
+-1-50: Enter the dream of...
+-26-75: Enter the dream of...
+-51-100: Enter the dream of...
+-76-100: Enter the dream of... (same as first)
+-Each dream:
+	-Safe path: Earn (5 x Dream Affinity) Lamenting Whispers (shop currency), Dream Affinity x1
+	-Risky path: Earn (5 x Dream Affinity) Fragments, 2-5 Terror, Dream Affinity x3
+	-Hidden path (costs Dream Affinity x10): Secret
+Shop:
+-Lamenting Whispers: 50e/1e
+-Fuel: 3lm/1lw
+-Cannonball: 1lm/0lw
+-Romantic Literature: 5lw/2lw
+-Coffee: 0lw/12lw
+-Scientific Advancement: 50lw/25lw
+-Ray-Drenched Cinder: 100lw/50lw
+-Dreamlike Shroud: 250lw/100lw (+9 Veils, Bridge)
