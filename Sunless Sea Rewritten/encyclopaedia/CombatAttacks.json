@@ -597,6 +597,29 @@
 		"Animation": "BeamRed",
 		"AnimationNumber": 0
 	},
+	{
+		"Name": "LastResort",
+		"QualityRequired": null,
+		"QualityRequiredId": 720033,
+		"QualityCost": null,
+		"QualityCostId": 710104,
+		"ExposedQuality": null,
+		"ExposedQualityId": 0,
+		"Image": "gun_purple_square",
+		"Description": "Deals {x} damage against ships and {y} damage against creatures.",
+		"RammingAttack": false,
+		"OnlyWhenExposed": false,
+		"Range": 200,
+		"Orientation": 0,
+		"Arc": 200,
+		"BaseHullDamage": 30,
+		"BaseLifeDamage": 24,
+		"ExposedQualityDamage": -2,
+		"StaggerAmount": 0,
+		"BaseWarmUp": 6,
+		"Animation": "SalvoBig",
+		"AnimationNumber": 0
+	},
 	
 	// ENEMY
 	
@@ -819,7 +842,7 @@
 		"Description": null,
 		"RammingAttack": false,
 		"OnlyWhenExposed": false,
-		"Range": 180,
+		"Range": 100,
 		"Orientation": 0,
 		"Arc": 360,
 		"BaseHullDamage": 10,

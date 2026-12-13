@@ -1,6 +1,6 @@
 Sunless Sea: Rewritten
 
-Current ID: 607272
+Current ID: 607524
 Quality ID: 700415
 Cargo ID:   710117
 Gear ID:	720023
@@ -1604,6 +1604,7 @@ v1.0
 -Updated the Mute Ventriloquist's art.
 -Added some Overheard at Zee events.
 -Added 50 new Something Awaits You barks.
+-Reduced the range of the Prototype Devastator's secret weapon.
 -Signals of Virtue has been moved to End Paren.
 -Removed Ye Olde Debugger's Shoppe.
 -Various text and bug fixes.
@@ -1612,7 +1613,6 @@ v1.0
 
 TODO
 -Bracksoot
--Founder's Island
 
 Hypatia: Vines and Victuals / The Fruits of Labour
 -Earn the Polished Polymath's respect by bringing her Scintillack.
